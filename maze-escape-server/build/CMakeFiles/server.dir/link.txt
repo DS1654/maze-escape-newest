@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/server.dir/src/main.c.o CMakeFiles/server.dir/src/server.c.o CMakeFiles/server.dir/src/hra.c.o CMakeFiles/server.dir/src/mapy.c.o CMakeFiles/server.dir/src/konzola.c.o CMakeFiles/server.dir/shared/siet_posix.c.o -o server  -lm 

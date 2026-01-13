@@ -1,0 +1,3 @@
+/home/slamka7/semestralka/maze-escape-server/build/CMakeFiles/server.dir
+/home/slamka7/semestralka/maze-escape-server/build/CMakeFiles/edit_cache.dir
+/home/slamka7/semestralka/maze-escape-server/build/CMakeFiles/rebuild_cache.dir
